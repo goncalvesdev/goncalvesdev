@@ -1,4 +1,6 @@
-# Gustavo Gonçalves
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Gustavo Gonçalves - Software Engineer">
+</p>
 
 [🇧🇷 Português](#-português) · [🇺🇸 English](#-english)
 
