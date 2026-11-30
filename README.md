@@ -1,4 +1,4 @@
-# Olá, eu sou o Gustavo 👋
+# Gustavo Gonçalve
 
 [🇧🇷 Português](#-português) · [🇺🇸 English](#-english)
 
