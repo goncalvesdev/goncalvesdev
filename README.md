@@ -4,8 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="#-português">🇧🇷 Português</a>
-  &nbsp; • &nbsp;
+  <a href="#-português">🇧🇷 Português</a> &nbsp; • &nbsp;
   <a href="#-english">🇺🇸 English</a>
 </p>
 
@@ -28,77 +27,18 @@ Desenvolvedor de software e empreendedor, com atuação no desenvolvimento de so
 
 ### 🎯 Áreas de atuação
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>📱 Mobile Development</h3>
-      Aplicações mobile para Android e iOS.
-    </td>
-    <td width="50%">
-      <h3>🌐 Web Development</h3>
-      Aplicações web, plataformas e sistemas.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>⚙️ Backend Development</h3>
-      APIs REST, integrações e serviços.
-    </td>
-    <td>
-      <h3>🏗️ Software Architecture</h3>
-      Arquitetura em camadas, modularidade e escalabilidade.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>☁️ DevOps & Infrastructure</h3>
-      VPS, Linux, Docker, Coolify e CI/CD.
-    </td>
-    <td>
-      <h3>🤖 AI & Automation</h3>
-      LLMs, Ollama, agentes inteligentes e automações.
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="assets/expertise-pt.svg" width="100%" alt="Cards de áreas de atuação: desenvolvimento, arquitetura, DevOps, IA, produtos e full stack" /></p>
 
 ### 🌟 Projetos em destaque
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🟣 SG Tecnologia e Automações</h3>
-      <p>Empresa de tecnologia e automação que estamos construindo.</p>
-      <p><strong>Status:</strong> Em construção 🛠️</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🔷 Quantum Coding</h3>
-      <p>Soluções tecnológicas sob medida: aplicações web, mobile e APIs.</p>
-      <p><a href="https://quantumcoding.com.br">Visitar projeto ↗</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🟢 BoxTools</h3>
-      <p>Plataforma web com front-end em TypeScript e API em PHP.</p>
-      <p><a href="https://boxtools.com.br">Visitar projeto ↗</a></p>
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="assets/projects-pt.svg" width="100%" alt="Cards de SG Tecnologia e Automações, Quantum Coding e BoxTools" /></p>
 
 ### 🌐 Projetos e aplicações no ar
 
-<p align="center">
-  <a href="https://kallynegomes.com.br">
-    <img src="https://img.shields.io/badge/Kallyne_Gomes-Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://quantumcoding.com.br">
-    <img src="https://img.shields.io/badge/Quantum_Coding-Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://boxtools.com.br">
-    <img src="https://img.shields.io/badge/BoxTools-Website-059669?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://soldadoscristo.com.br">
-    <img src="https://img.shields.io/badge/Soldados_de_Cristo-Website-D97706?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
+- [Kallyne Gomes](https://kallynegomes.com.br)
+- [Quantum Coding](https://quantumcoding.com.br)
+- [BoxTools](https://boxtools.com.br)
+- [Soldados de Cristo](https://soldadoscristo.com.br)
 
 ---
 
@@ -119,77 +59,18 @@ Software developer and entrepreneur focused on building end-to-end digital solut
 
 ### 🎯 Areas of expertise
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>📱 Mobile Development</h3>
-      Android and iOS mobile applications.
-    </td>
-    <td width="50%">
-      <h3>🌐 Web Development</h3>
-      Web applications, platforms and systems.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>⚙️ Backend Development</h3>
-      REST APIs, integrations and services.
-    </td>
-    <td>
-      <h3>🏗️ Software Architecture</h3>
-      Layered architecture, modularity and scalability.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>☁️ DevOps & Infrastructure</h3>
-      VPS, Linux, Docker, Coolify and CI/CD.
-    </td>
-    <td>
-      <h3>🤖 AI & Automation</h3>
-      LLMs, Ollama, intelligent agents and automation.
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="assets/expertise-en.svg" width="100%" alt="Expertise cards for software development, architecture, DevOps, AI, product development and full stack" /></p>
 
 ### 🌟 Featured projects
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🟣 SG Tecnologia e Automações</h3>
-      <p>Technology and automation company we're building.</p>
-      <p><strong>Status:</strong> Work in progress 🛠️</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🔷 Quantum Coding</h3>
-      <p>Custom technology solutions: web, mobile applications and APIs.</p>
-      <p><a href="https://quantumcoding.com.br">Visit project ↗</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🟢 BoxTools</h3>
-      <p>Web platform with a TypeScript front end and PHP API.</p>
-      <p><a href="https://boxtools.com.br">Visit project ↗</a></p>
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="assets/projects-en.svg" width="100%" alt="Cards for SG Tecnologia e Automações, Quantum Coding and BoxTools" /></p>
 
 ### 🌐 Live projects and applications
 
-<p align="center">
-  <a href="https://kallynegomes.com.br">
-    <img src="https://img.shields.io/badge/Kallyne_Gomes-Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://quantumcoding.com.br">
-    <img src="https://img.shields.io/badge/Quantum_Coding-Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://boxtools.com.br">
-    <img src="https://img.shields.io/badge/BoxTools-Website-059669?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://soldadoscristo.com.br">
-    <img src="https://img.shields.io/badge/Soldados_de_Cristo-Website-D97706?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
+- [Kallyne Gomes](https://kallynegomes.com.br)
+- [Quantum Coding](https://quantumcoding.com.br)
+- [BoxTools](https://boxtools.com.br)
+- [Soldados de Cristo](https://soldadoscristo.com.br)
 
 ---
 
