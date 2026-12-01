@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="44" viewBox="0 0 244 44" role="img" aria-label="quantumcoding.com.br">
+  <rect x="1" y="1" width="242" height="42" rx="21" fill="#101A30" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="23" cy="22" r="10" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+  <path d="M13 22h20M23 12c-5 5-5 15 0 20m0-20c5 5 5 15 0 20" fill="none" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="42" y="27" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="13" font-weight="600">quantumcoding.com.br</text>
+  <path d="M223 24v-8h-8m1 7 8-8" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

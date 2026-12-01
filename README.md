@@ -36,7 +36,12 @@ Desenvolvedor de software e empreendedor, atuando na criação de soluções dig
 
 ### 🌐 No ar
 
-[kallynegomes.com.br](https://kallynegomes.com.br) · [quantumcoding.com.br](https://quantumcoding.com.br) · [boxtools.com.br](https://boxtools.com.br) · [soldadoscristo.com.br](https://soldadoscristo.com.br)
+<p align="center">
+  <a href="https://kallynegomes.com.br"><img src="assets/readme/site-kallyne.svg" width="236" alt="kallynegomes.com.br" /></a>　
+  <a href="https://quantumcoding.com.br"><img src="assets/readme/site-quantum.svg" width="244" alt="quantumcoding.com.br" /></a>　
+  <a href="https://boxtools.com.br"><img src="assets/readme/site-boxtools.svg" width="204" alt="boxtools.com.br" /></a>　
+  <a href="https://soldadoscristo.com.br"><img src="assets/readme/site-soldados.svg" width="250" alt="soldadoscristo.com.br" /></a>
+</p>
 
 ---
 
@@ -70,7 +75,12 @@ Software developer and entrepreneur creating digital solutions for web, mobile a
 
 ### 🌐 Live
 
-[kallynegomes.com.br](https://kallynegomes.com.br) · [quantumcoding.com.br](https://quantumcoding.com.br) · [boxtools.com.br](https://boxtools.com.br) · [soldadoscristo.com.br](https://soldadoscristo.com.br)
+<p align="center">
+  <a href="https://kallynegomes.com.br"><img src="assets/readme/site-kallyne.svg" width="236" alt="kallynegomes.com.br" /></a>　
+  <a href="https://quantumcoding.com.br"><img src="assets/readme/site-quantum.svg" width="244" alt="quantumcoding.com.br" /></a>　
+  <a href="https://boxtools.com.br"><img src="assets/readme/site-boxtools.svg" width="204" alt="boxtools.com.br" /></a>　
+  <a href="https://soldadoscristo.com.br"><img src="assets/readme/site-soldados.svg" width="250" alt="soldadoscristo.com.br" /></a>
+</p>
 
 ---
 
@@ -120,13 +130,8 @@ Software developer and entrepreneur creating digital solutions for web, mobile a
 
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
----
-
-## 📊 GitHub Activity
-
+### 📊 GitHub Activity
 <p align="center"><img src="metrics.svg" width="100%" alt="GitHub metrics" /></p>
-
----
 
 ## 📫 Contato / Contact
 
