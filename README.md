@@ -131,7 +131,7 @@ Software developer and entrepreneur creating digital solutions for web, mobile a
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 ### 📊 GitHub Activity
-<p align="center"><img src="metrics.svg" width="100%" alt="GitHub metrics" /></p>
+<p align="center"><img src="metrics.svg" width="50%" alt="GitHub metrics" /></p>
 
 ## 📫 Contato / Contact
 
