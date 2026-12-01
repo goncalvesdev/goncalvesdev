@@ -14,7 +14,7 @@
 
 Desenvolvedor de software e empreendedor, apaixonado por tecnologia e criação de produtos digitais. Atuo no desenvolvimento de aplicações mobile, web e desktop, arquitetura de software e infraestrutura, acompanhando projetos desde a concepção até sua implantação e operação em produção.
 
-- Desenvolvedor Flutter na **Access**.
+- Desenvolvedor Flutter na **Access.Run**.
 - CEO da **SG Tecnologia e Automações** (em construção).
 - CEO da **[Quantum Coding Soluções Tecnológicas](https://quantumcoding.com.br)**.
 
@@ -22,7 +22,7 @@ Desenvolvedor de software e empreendedor, apaixonado por tecnologia e criação 
 
 | Projeto | Descrição | Tecnologias / Área |
 |---|---|---|
-| **SG Tecnologia e Automações** | Empresa de tecnologia e automação em construção. | Em definição |
+| **SG Tecnologia e Automações** | Empresa de tecnologia e automação em construção. | Web, Mobile, APIs |
 | **[Quantum Coding](https://quantumcoding.com.br)** | Soluções tecnológicas sob medida. | Web, Mobile, APIs |
 | **[BoxTools](https://boxtools.com.br)** | Plataforma web com front-end em TypeScript e API em PHP. | TypeScript, PHP |
 
@@ -54,7 +54,7 @@ Desenvolvedor de software e empreendedor, apaixonado por tecnologia e criação 
 
 Software developer and entrepreneur passionate about technology and digital product creation. I build mobile, web and desktop applications, work on software architecture and infrastructure, and follow projects from conception through deployment and operation in production.
 
-- Flutter Developer at **Access**.
+- Flutter Developer at **Access.Run**.
 - CEO of **SG Tecnologia e Automações** (in development).
 - CEO of **[Quantum Coding Soluções Tecnológicas](https://quantumcoding.com.br)**.
 
@@ -62,7 +62,7 @@ Software developer and entrepreneur passionate about technology and digital prod
 
 | Project | Description | Technologies / Area |
 |---|---|---|
-| **SG Tecnologia e Automações** | Technology and automation company in development. | To be defined |
+| **SG Tecnologia e Automações** | Technology and automation company in development. | Web, Mobile, APIs |
 | **[Quantum Coding](https://quantumcoding.com.br)** | Custom technology solutions. | Web, Mobile, APIs |
 | **[BoxTools](https://boxtools.com.br)** | Web platform with a TypeScript front end and PHP API. | TypeScript, PHP |
 
