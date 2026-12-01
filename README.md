@@ -1,74 +1,76 @@
 <p align="center">
-  <img src="assets/github-banner.png" width="100%" alt="Gustavo Gonçalves - Software Engineer">
+  <img src="assets/github-banner.png" width="100%" alt="Gustavo Gonçalves - Software Engineer" />
 </p>
 
-[🇧🇷 Português](#-português) · [🇺🇸 English](#-english)
+<p align="center"><a href="#-português">🇧🇷 Português</a> · <a href="#-english">🇺🇸 English</a></p>
 
 ---
 
 ## 🇧🇷 Português
 
-Desenvolvedor de software e empreendedor, com atuação no desenvolvimento de soluções digitais de ponta a ponta. Trabalho desde a concepção e arquitetura até a implementação, infraestrutura e publicação de aplicações em produção. Sempre explorando novas tecnologias e buscando transformar desafios em soluções eficientes. 🚀
+Desenvolvedor de software e empreendedor, atuando na criação de soluções digitais para web, mobile e desktop. Trabalho com desenvolvimento, arquitetura de software e infraestrutura, acompanhando projetos desde a concepção até a implantação em produção.
 
-- 📱 Desenvolvedor **Flutter** na **Access**
-- 🏢 CEO da **SG Tecnologia e Automações** (em construção 🛠️)
-- 💡 CEO da **[Quantum Coding Soluções Tecnológicas](https://quantumcoding.com.br)**
-- 🏗️ Desenvolvimento de aplicações, APIs, arquitetura de software e sistemas integrados
-- ☁️ Gerenciamento de infraestrutura: VPS, Linux, Docker, Coolify e CI/CD
-- 🤖 Interesse em inteligência artificial, agentes inteligentes e automações
+- Desenvolvedor Flutter na **Access**.
+- CEO da **SG Tecnologia e Automações** (em construção).
+- CEO da **[Quantum Coding Soluções Tecnológicas](https://quantumcoding.com.br)**.
 
-### 🌟 Projetos em destaque
+### 🌟 Projetos
 
-| Projeto | O que é |
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| **SG Tecnologia e Automações** | Empresa de tecnologia e automação em construção. | Em definição |
+| **[Quantum Coding](https://quantumcoding.com.br)** | Soluções tecnológicas sob medida para web, mobile e APIs. | Em definição |
+| **[BoxTools](https://boxtools.com.br)** | Plataforma web com front-end em TypeScript e API em PHP. | TypeScript, PHP |
+
+### Especialidades
+
+| Área | Descrição |
 |---|---|
-| **SG Tecnologia e Automações** | Empresa de tecnologia e automação que estamos construindo |
-| **[Quantum Coding](https://quantumcoding.com.br)** | Soluções tecnológicas sob medida: web, mobile e APIs |
-| **[BoxTools](https://boxtools.com.br)** | Plataforma web com front-end em TypeScript e API em PHP |
+| **Mobile Development** | Aplicativos mobile com Flutter. |
+| **Web Development** | Aplicações web e interfaces. |
+| **Backend Development** | APIs e serviços para aplicações. |
+| **Software Architecture** | Arquitetura em camadas, separação de responsabilidades e sistemas escaláveis e integrados. |
+| **DevOps & Infrastructure** | VPS, Linux, Docker, Coolify, bancos de dados e CI/CD. |
+| **AI & Automation** | Ollama, agentes inteligentes e automações. |
+| **Product Development** | Desenvolvimento de produtos digitais da concepção à implantação. |
 
 ### 🌐 No ar
 
 [kallynegomes.com.br](https://kallynegomes.com.br) · [quantumcoding.com.br](https://quantumcoding.com.br) · [boxtools.com.br](https://boxtools.com.br) · [soldadoscristo.com.br](https://soldadoscristo.com.br)
 
-### 🏗️ Áreas de atuação
-
-- **Software Development:** aplicações mobile, web, desktop e APIs.
-- **Software Architecture:** arquitetura em camadas, separação de responsabilidades e sistemas escaláveis.
-- **DevOps & Infrastructure:** gerenciamento de VPS, Linux, Docker, Coolify, bancos de dados e CI/CD.
-- **AI & Automation:** LLMs, Ollama, agentes inteligentes e automações.
-- **Product Development:** concepção, desenvolvimento, implantação e manutenção de produtos digitais.
-
 ---
 
 ## 🇺🇸 English
 
-Software developer and entrepreneur focused on building end-to-end digital solutions. I work across the entire development lifecycle, from conception and architecture to implementation, infrastructure and production deployment. Always exploring new technologies and turning challenges into efficient solutions. 🚀
+Software developer and entrepreneur creating digital solutions for web, mobile and desktop. I work with software development, architecture and infrastructure, following projects from conception through production deployment.
 
-- 📱 **Flutter** Developer at **Access**
-- 🏢 CEO of **SG Tecnologia e Automações** (work in progress 🛠️)
-- 💡 CEO of **[Quantum Coding Soluções Tecnológicas](https://quantumcoding.com.br)**
-- 🏗️ Application development, APIs, software architecture and integrated systems
-- ☁️ Infrastructure management: VPS, Linux, Docker, Coolify and CI/CD
-- 🤖 Interested in artificial intelligence, intelligent agents and automation
+- Flutter Developer at **Access**.
+- CEO of **SG Tecnologia e Automações** (in development).
+- CEO of **[Quantum Coding Soluções Tecnológicas](https://quantumcoding.com.br)**.
 
-### 🌟 Featured Projects
+### 🌟 Projects
 
-| Project | What it is |
+| Project | Description | Technologies |
+|---|---|---|
+| **SG Tecnologia e Automações** | Technology and automation company in development. | To be defined |
+| **[Quantum Coding](https://quantumcoding.com.br)** | Custom technology solutions for web, mobile and APIs. | To be defined |
+| **[BoxTools](https://boxtools.com.br)** | Web platform with a TypeScript front end and PHP API. | TypeScript, PHP |
+
+### Areas of expertise
+
+| Area | Description |
 |---|---|
-| **SG Tecnologia e Automações** | Technology and automation company we're building |
-| **[Quantum Coding](https://quantumcoding.com.br)** | Custom technology solutions: web, mobile and APIs |
-| **[BoxTools](https://boxtools.com.br)** | Web platform with a TypeScript front end and a PHP API |
+| **Mobile Development** | Mobile applications built with Flutter. |
+| **Web Development** | Web applications and interfaces. |
+| **Backend Development** | APIs and application services. |
+| **Software Architecture** | Layered architecture, separation of concerns, and scalable, integrated systems. |
+| **DevOps & Infrastructure** | VPS, Linux, Docker, Coolify, databases and CI/CD. |
+| **AI & Automation** | Ollama, intelligent agents and automation. |
+| **Product Development** | Digital product development from conception to deployment. |
 
 ### 🌐 Live
 
 [kallynegomes.com.br](https://kallynegomes.com.br) · [quantumcoding.com.br](https://quantumcoding.com.br) · [boxtools.com.br](https://boxtools.com.br) · [soldadoscristo.com.br](https://soldadoscristo.com.br)
-
-### 🏗️ Areas of Expertise
-
-- **Software Development:** mobile, web, desktop applications and APIs.
-- **Software Architecture:** layered architecture, separation of concerns and scalable systems.
-- **DevOps & Infrastructure:** VPS management, Linux, Docker, Coolify, databases and CI/CD.
-- **AI & Automation:** LLMs, Ollama, intelligent agents and automation.
-- **Product Development:** conception, development, deployment and maintenance of digital products.
 
 ---
 
@@ -82,7 +84,7 @@ Software developer and entrepreneur focused on building end-to-end digital solut
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 
-**Front end**
+**Frontend**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -92,7 +94,7 @@ Software developer and entrepreneur focused on building end-to-end digital solut
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**Back end**
+**Backend**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -106,7 +108,7 @@ Software developer and entrepreneur focused on building end-to-end digital solut
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**DevOps**
+**DevOps & Infrastructure**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Coolify](https://img.shields.io/badge/Coolify-6B16ED?style=for-the-badge&logo=coolify&logoColor=white)
@@ -120,12 +122,16 @@ Software developer and entrepreneur focused on building end-to-end digital solut
 
 ---
 
-## 📊 GitHub
+## 📊 GitHub Activity
 
-![GitHub metrics](metrics.svg)
+<p align="center"><img src="metrics.svg" width="100%" alt="GitHub metrics" /></p>
 
 ---
 
 ## 📫 Contato / Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-gon%C3%A7alves-962679131/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gustavogo227@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gustavo246/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/gustavo-gon%C3%A7alves-962679131/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:gustavogo227@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.instagram.com/gustavo246/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
