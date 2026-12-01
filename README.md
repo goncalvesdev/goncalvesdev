@@ -2,13 +2,17 @@
   <img src="assets/github-banner.png" width="100%" alt="Gustavo Gonçalves - Software Engineer" />
 </p>
 
-<p align="center"><a href="#-português">🇧🇷 Português</a> · <a href="#-english">🇺🇸 English</a></p>
+<p align="center">
+  <a href="#portugues">🇧🇷 Português</a> ·
+  <a href="#english">🇺🇸 English</a>
+</p>
 
 ---
 
+<a id="portugues"></a>
 ## 🇧🇷 Português
 
-Desenvolvedor de software e empreendedor, atuando na criação de soluções digitais para web, mobile e desktop. Trabalho com desenvolvimento, arquitetura de software e infraestrutura, acompanhando projetos desde a concepção até a implantação em produção.
+Desenvolvedor de software e empreendedor, apaixonado por tecnologia e criação de produtos digitais. Atuo no desenvolvimento de aplicações mobile, web e desktop, arquitetura de software e infraestrutura, acompanhando projetos desde a concepção até sua implantação e operação em produção.
 
 - Desenvolvedor Flutter na **Access**.
 - CEO da **SG Tecnologia e Automações** (em construção).
@@ -16,23 +20,23 @@ Desenvolvedor de software e empreendedor, atuando na criação de soluções dig
 
 ### 🌟 Projetos
 
-| Projeto | Descrição | Tecnologias |
+| Projeto | Descrição | Tecnologias / Área |
 |---|---|---|
 | **SG Tecnologia e Automações** | Empresa de tecnologia e automação em construção. | Em definição |
-| **[Quantum Coding](https://quantumcoding.com.br)** | Soluções tecnológicas sob medida para web, mobile e APIs. | Em definição |
+| **[Quantum Coding](https://quantumcoding.com.br)** | Soluções tecnológicas sob medida. | Web, Mobile, APIs |
 | **[BoxTools](https://boxtools.com.br)** | Plataforma web com front-end em TypeScript e API em PHP. | TypeScript, PHP |
 
 ### Especialidades
 
 | Área | Descrição |
 |---|---|
-| **Mobile Development** | Aplicativos mobile com Flutter. |
-| **Web Development** | Aplicações web e interfaces. |
-| **Backend Development** | APIs e serviços para aplicações. |
-| **Software Architecture** | Arquitetura em camadas, separação de responsabilidades e sistemas escaláveis e integrados. |
-| **DevOps & Infrastructure** | VPS, Linux, Docker, Coolify, bancos de dados e CI/CD. |
-| **AI & Automation** | Ollama, agentes inteligentes e automações. |
-| **Product Development** | Desenvolvimento de produtos digitais da concepção à implantação. |
+| **Mobile Development** | Aplicações multiplataforma para Android e iOS. |
+| **Web Development** | Aplicações web, plataformas e interfaces responsivas. |
+| **Backend Development** | APIs REST, integrações, autenticação e serviços. |
+| **Software Architecture** | Arquitetura em camadas, modularidade e separação de responsabilidades. |
+| **DevOps & Infrastructure** | Administração de servidores, containers, deploy e CI/CD. |
+| **AI & Automation** | Integração com LLMs, agentes inteligentes e automações. |
+| **Product Development** | Planejamento, desenvolvimento, implantação e evolução de produtos digitais. |
 
 ### 🌐 No ar
 
@@ -45,9 +49,10 @@ Desenvolvedor de software e empreendedor, atuando na criação de soluções dig
 
 ---
 
+<a id="english"></a>
 ## 🇺🇸 English
 
-Software developer and entrepreneur creating digital solutions for web, mobile and desktop. I work with software development, architecture and infrastructure, following projects from conception through production deployment.
+Software developer and entrepreneur passionate about technology and digital product creation. I build mobile, web and desktop applications, work on software architecture and infrastructure, and follow projects from conception through deployment and operation in production.
 
 - Flutter Developer at **Access**.
 - CEO of **SG Tecnologia e Automações** (in development).
@@ -55,23 +60,23 @@ Software developer and entrepreneur creating digital solutions for web, mobile a
 
 ### 🌟 Projects
 
-| Project | Description | Technologies |
+| Project | Description | Technologies / Area |
 |---|---|---|
 | **SG Tecnologia e Automações** | Technology and automation company in development. | To be defined |
-| **[Quantum Coding](https://quantumcoding.com.br)** | Custom technology solutions for web, mobile and APIs. | To be defined |
+| **[Quantum Coding](https://quantumcoding.com.br)** | Custom technology solutions. | Web, Mobile, APIs |
 | **[BoxTools](https://boxtools.com.br)** | Web platform with a TypeScript front end and PHP API. | TypeScript, PHP |
 
 ### Areas of expertise
 
 | Area | Description |
 |---|---|
-| **Mobile Development** | Mobile applications built with Flutter. |
-| **Web Development** | Web applications and interfaces. |
-| **Backend Development** | APIs and application services. |
-| **Software Architecture** | Layered architecture, separation of concerns, and scalable, integrated systems. |
-| **DevOps & Infrastructure** | VPS, Linux, Docker, Coolify, databases and CI/CD. |
-| **AI & Automation** | Ollama, intelligent agents and automation. |
-| **Product Development** | Digital product development from conception to deployment. |
+| **Mobile Development** | Cross-platform applications for Android and iOS. |
+| **Web Development** | Web applications, platforms and responsive interfaces. |
+| **Backend Development** | REST APIs, integrations, authentication and services. |
+| **Software Architecture** | Layered architecture, modularity and separation of concerns. |
+| **DevOps & Infrastructure** | Server administration, containers, deployment and CI/CD. |
+| **AI & Automation** | LLM integrations, intelligent agents and automation. |
+| **Product Development** | Planning, development, deployment and evolution of digital products. |
 
 ### 🌐 Live
 
@@ -130,8 +135,19 @@ Software developer and entrepreneur creating digital solutions for web, mobile a
 
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
-### 📊 GitHub Activity
-<p align="center"><img src="metrics.svg" width="50%" alt="GitHub metrics" /></p>
+**Tools & Development**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="metrics.svg" width="75%" alt="GitHub Metrics" />
+</p>
 
 ## 📫 Contato / Contact
 
