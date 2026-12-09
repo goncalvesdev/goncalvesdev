@@ -15,7 +15,7 @@
 Desenvolvedor de software e empreendedor, apaixonado por tecnologia e criação de produtos digitais. Atuo no desenvolvimento de aplicações mobile, web e desktop, arquitetura de software e infraestrutura, acompanhando projetos desde a concepção até sua implantação e operação em produção.
 
 - Desenvolvedor Flutter na **Access.Run**.
-- CEO da **SG Tecnologia e Automações** (em construção).
+- CEO da **SG Tecnologia e Automações**.
 - CEO da **[Quantum Coding Soluções Tecnológicas](https://quantumcoding.com.br)**.
 
 ### 🌟 Projetos
@@ -55,7 +55,7 @@ Desenvolvedor de software e empreendedor, apaixonado por tecnologia e criação 
 Software developer and entrepreneur passionate about technology and digital product creation. I build mobile, web and desktop applications, work on software architecture and infrastructure, and follow projects from conception through deployment and operation in production.
 
 - Flutter Developer at **Access.Run**.
-- CEO of **SG Tecnologia e Automações** (in development).
+- CEO of **SG Tecnologia e Automações**.
 - CEO of **[Quantum Coding Soluções Tecnológicas](https://quantumcoding.com.br)**.
 
 ### 🌟 Projects
